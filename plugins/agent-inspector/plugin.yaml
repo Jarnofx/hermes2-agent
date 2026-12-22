@@ -1,0 +1,18 @@
+name: agent-inspector
+version: 0.1.0
+description: "Full backend audit trail: every inference cycle, tool call, compaction/summary, delegation and session lifecycle event, redacted and persisted to a local per-profile SQLite store."
+author: "James (hermes2 fork)"
+provides_hooks:
+  - pre_api_request
+  - post_api_request
+  - api_request_error
+  - pre_auxiliary_call
+  - post_auxiliary_call
+  - pre_tool_call
+  - on_tool_start
+  - post_tool_call
+  - post_compaction
+  - subagent_start
+  - subagent_stop
+  - on_session_start
+  - on_session_end
